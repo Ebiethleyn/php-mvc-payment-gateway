@@ -1,0 +1,10 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Jika yang diakses bukan folder asli atau file asli
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Tangkap semua URL dan kirim sebagai parameter ke index.php
+RewriteRule ^(.*)$ index.php?url=$1 [L,QSA]
