@@ -1,0 +1,10 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f6f9; margin: 0; color: #333; }
+.container { width: 80%; margin: 0 auto; max-width: 800px; }
+header { background-color: #0f172a; color: white; padding: 15px 0; }
+header h1 { margin: 0; font-size: 24px; }
+.content { margin-top: 30px; }
+.card { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+.price { font-size: 20px; font-weight: bold; color: #2563eb; margin: 10px 0; }
+.btn-buy { background-color: #2563eb; color: white; border: none; padding: 12px 20px; font-size: 16px; border-radius: 5px; cursor: pointer; font-weight: bold; width: 100%; transition: background 0.2s; }
+.btn-buy:hover { background-color: #1d4ed8; }
+footer { text-align: center; margin-top: 5px; padding: 20px; color: #64748b; font-size: 14px; }
